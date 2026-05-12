@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Faca o seu pedido:</title>
+        <link rel="stylesheet" href="estilo.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla&family=Stoke&display=swap">
+    </head>
+    <body>
+        <header>
+            <img src="img/CarrapetLogoTopo.png" class="imgLogo">
+            <div class="ender">
+                Largo do Frajola, 23<br>
+                Tel: (21) 94321-1234<br>
+                contato@carrapet.com.br
+            </div>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Apresentação</a></li>                    
+                <li><a href="cuidados.html" target="_blank">Cuidados</a></li>
+                <li><a href="produtos.html" target="_blank">Produtos</a></li>
+                <li><a href="pedidos.html" target="_blank">Pedidos</a></li>
+            </ul>
+        </nav>
+        <section>
+            <h2>Compras</h2>
+            <form class="divCompras">
+                <fieldset>
+                    <legend>Identificacao</legend>
+                    <div class="divLinha">
+                        <label class="colPri">Nome:</label>
+                        <input type="text" name="nome" class="inpGrande">
+                        <label class="colPri">Email:</label>
+                        <input type="email" name="email" class="inpGrande">
+                    </div>
+                    <div class="divLinha">
+                        <label class="colPri">Endereco:</label>
+                        <textarea name="endereco" class="impEnder"></textarea>
+                    </div>
+                    <div>
+                        <label>Telefone:</label>
+                        <input type="tel" name="telefone" class="impTelef">
+                        <label>Celular:</label>
+                        <input type="tel" name="celular" class="impTelef">
+                    </div>
+                    <fieldset class="fsEsq">
+                        <legend>Genero:</legend>
+                        <div>
+                            <input type="radio" name="genero" value="M"> Masc.
+                            <input type="radio" name="genero" value="F"> Fem.
+                        </div>
+                    </fieldset>
+                    <fieldset class="fsDir">
+                        <legend>Nascimento:</legend>
+                        <div>
+                            <input type="text" name="dia" size="2" maxlength="2"> /
+                            <input type="text" name="mes" size="2" maxlength="2"> /
+                            <input type="text" name="ano" size="4" maxlength="4">
+                        </div>
+                    </fieldset>
+                </fieldset>
+                <fieldset>
+                    <legend>Selecao de Produtos e Pagamento</legend>
+                    <div class="divLinha">
+                        <select name="produto" class="colSelProd">
+                            <option>---</option>
+                            <optgroup label="Ração Cão">
+                                <option value="pedigree">PEDIGREE Carne 10kg</option>
+                                <option value="purina">Purina Alpo C&F 10kg</option>
+                            </optgroup>
+                            <optgroup label="Ração Gato">
+                                <option value="granplus">GranPLus Choice C&F 10kg</option>
+                            </optgroup>
+                            <optgroup label="Brinquedo Cão">
+                                <option value="jambo">JAMBO Osso Silicone</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Cartao</legend>
+                    <div class="divLinha">
+                        <label class="colPriPag">Bandeira:</label>
+                        <input type="radio" name="bandeira" value="visa"> Visa
+                        <input type="radio" name="bandeira" value="master"> Master
+                        <input type="radio" name="bandeira" value="elo"> Elo
+                    </div>
+                    <div class="divLinha">
+                        <label class="colPri">Validade:</label>
+                        <input type="text" name="validade" class="impMedio" placeholder="mm/aaaa">
+                        <label>Número:</label>
+                        <input type="text" name="numerocartao" class="impNCC">
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="divLinha">
+                        <textarea name="observacoes" class="inpGrande"></textarea>
+                    </div>
+                </fieldset>
+                <div class="botoes">
+                    <input type="submit" value="Confirmar">
+                    <input type="reset" value="Limpar">
+                </div>
+            </form>
+        </section>
+    </body>
+</html>
